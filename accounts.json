@@ -1,0 +1,22 @@
+[
+  {
+    "uid": "FIRST_ACCOUNT_UID",
+    "password": "FIRST_ACCOUNT_PASSWORD",
+    "region": "IND"
+  },
+  {
+    "uid": "SECOND_ACCOUNT_UID",
+    "password": "SECOND_ACCOUNT_PASSWORD",
+    "region": "IND"
+  },
+  {
+    "uid": "THIRD_ACCOUNT_UID",
+    "password": "THIRD_ACCOUNT_PASSWORD",
+    "region": "IND"
+  },
+  {
+    "uid": "FOURTH_ACCOUNT_UID",
+    "password": "FOURTH_ACCOUNT_PASSWORD",
+    "region": "IND"
+  }
+]
